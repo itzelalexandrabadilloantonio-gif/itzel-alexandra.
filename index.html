@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rosemary Garden | El Romero</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green:#405e4b;
+  --sage:#dce8dc;
+  --pink:#ead1d4;
+  --cream:#faf7ef;
+  --gold:#b69a65;
+  --dark:#344438;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body {
+  background:var(--cream);
+  color:var(--dark);
+  font-family:'Poppins',sans-serif;
+  line-height:1.8;
+}
+
+.hero {
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:45px 20px;
+  background:
+  linear-gradient(#344c3b55,#344c3b66),
+  url('https://commons.wikimedia.org/wiki/Special:FilePath/Rosemary_plant.jpg')
+  center/cover;
+  color:white;
+}
+
+.hero-content {
+  max-width:750px;
+  padding:45px 25px;
+  border:1px solid #ffffff99;
+  background:#344c3b77;
+  backdrop-filter:blur(5px);
+  border-radius:30px;
+}
+
+.hero small {
+  letter-spacing:5px;
+  color:#f4e2d2;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(55px,10vw,100px);
+  line-height:1.2;
+  margin:20px 0;
+}
+
+.hero p {
+  font-size:16px;
+}
+
+.hero a {
+  display:inline-block;
+  margin-top:25px;
+  background:#f3e6dd;
+  color:#405e4b;
+  padding:13px 30px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+nav {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#fffdf7ee;
+  padding:15px 10px;
+  text-align:center;
+  box-shadow:0 4px 20px #0000000c;
+}
+
+nav a {
+  display:inline-block;
+  margin:5px 9px;
+  text-decoration:none;
+  color:var(--green);
+  font-size:12px;
+  font-weight:600;
+}
+
+nav a:hover {
+  color:#b77d89;
+}
+
+section {
+  max-width:1100px;
+  padding:75px 22px;
+  margin:auto;
+}
+
+.eyebrow {
+  text-align:center;
+  color:#b1848b;
+  letter-spacing:4px;
+  font-size:11px;
+  font-weight:600;
+}
+
+h2 {
+  font-family:'Playfair Display',serif;
+  color:var(--green);
+  text-align:center;
+  font-size:clamp(30px,5vw,43px);
+  margin:8px 0 30px;
+}
+
+.intro {
+  max-width:760px;
+  margin:auto;
+  text-align:center;
+}
+
+.line {
+  width:65px;
+  height:3px;
+  background:var(--gold);
+  margin:18px auto 28px;
+  border-radius:5px;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:23px;
+}
+
+.card {
+  background:white;
+  padding:25px;
+  border-radius:22px;
+  box-shadow:0 8px 30px #526b5012;
+  border:1px solid #e8e9dd;
+  transition:.3s;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px #526b5025;
+}
+
+.card h3 {
+  font-family:'Playfair Display',serif;
+  color:var(--green);
+  font-size:22px;
+  margin:8px 0;
+}
+
+.card img {
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  border-radius:15px;
+  margin-bottom:10px;
+}
+
+.number {
+  color:#bd9299;
+  font-size:28px;
+  font-family:'Playfair Display',serif;
+}
+
+.soft {
+  background:var(--sage);
+  border-radius:30px;
+  padding:35px;
+}
+
+.rose {
+  background:#f2e3e3;
+  border-radius:30px;
+  padding:35px;
+}
+
+.dark {
+  background:var(--green);
+  color:white;
+  border-radius:30px;
+  padding:40px;
+}
+
+.dark h2,.dark h3 {
+  color:white;
+}
+
+.dark p {
+  color:#f2f1e9;
+}
+
+.photo {
+  width:100%;
+  max-height:360px;
+  object-fit:cover;
+  border-radius:25px;
+  margin:25px 0;
+}
+
+ul {
+  padding-left:22px;
+}
+
+li {
+  margin-bottom:10px;
+}
+
+.note {
+  border-left:4px solid var(--gold);
+  background:#fff;
+  padding:20px;
+  border-radius:0 15px 15px 0;
+  margin-top:20px;
+}
+
+footer {
+  background:#344b3a;
+  color:white;
+  padding:55px 20px;
+  text-align:center;
+}
+
+footer h2 {
+  color:#f3e2dc;
+}
+
+footer p {
+  font-size:13px;
+}
+
+@media(max-width:600px) {
+  section {padding:50px 17px;}
+  .hero-content {padding:30px 15px;}
+  nav a {font-size:11px;margin:4px;}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+ <div class="hero-content">
+  <small>✿ HERBARIO NATURAL ✿</small>
+  <h1>Rosemary<br>Garden</h1>
+  <p>El maravilloso mundo del Romero</p>
+  <p><i>Salvia rosmarinus</i></p>
+  <a href="#inicio">Descubrir la planta ✿</a>
+ </div>
+</header>
+
+<nav>
+ <a href="#inicio">INICIO</a>
+ <a href="#nombre">NOMBRE</a>
+ <a href="#caracteristicas">CARACTERÍSTICAS</a>
+ <a href="#usos">USOS</a>
+ <a href="#propiedades">PROPIEDADES</a>
+ <a href="#experiencias">EXPERIENCIAS</a>
+ <a href="#aceite">ACEITE</a>
+ <a href="#conclusion">CONCLUSIÓN</a>
+</nav>
+
+<section id="inicio">
+ <p class="eyebrow">BIENVENIDOS A NUESTRO HERBARIO</p>
+ <h2>La magia de una planta natural</h2>
+ <div class="line"></div>
+
+ <div class="intro">
+  <p>
+   El romero es una planta aromática que ha acompañado
+   a las personas durante generaciones. Su aroma,
+   sus hojas y sus flores lo convierten en una de las
+   plantas más reconocidas en los hogares y jardines.
+  </p>
+  <p>
+   En esta investigación conoceremos su origen,
+   características, usos tradicionales, experiencias
+   y el proceso de obtención de su aceite esencial.
+  </p>
+ </div>
+
+ <img class="photo"
+ src="https://commons.wikimedia.org/wiki/Special:FilePath/Rosemary_plant.jpg"
+ alt="Planta de romero">
+</section>
+
+<section id="nombre">
+ <p class="eyebrow">01 · IDENTIDAD BOTÁNICA</p>
+ <h2>Conozcamos al Romero</h2>
+ <div class="line"></div>
+
+ <div class="soft">
+  <h3 style="font-family:'Playfair Display';font-size:27px">
+   Salvia rosmarinus
+  </h3>
+  <p><b>Nombre común:</b> Romero.</p>
+  <p><b>Nombre científico:</b> Salvia rosmarinus.</p>
+  <p><b>Nombre científico anterior:</b> Rosmarinus officinalis.</p>
+  <p><b>Familia:</b> Lamiaceae.</p>
+  <p><b>Origen:</b> Región mediterránea.</p>
+  <p><b>Tipo:</b> Arbusto aromático perenne.</p>
+  <p>
+   Es una planta de hojas persistentes, conocida
+   por su aroma intenso y sus aplicaciones culinarias,
+   aromáticas y tradicionales.
+  </p>
+ </div>
+</section>
+
+<section id="caracteristicas">
+ <p class="eyebrow">02 · DESCUBRIENDO LA NATURALEZA</p>
+ <h2>Características del Romero</h2>
+ <div class="line"></div>
+
+ <div class="grid">
+  <article class="card">
+   <span class="number">01</span>
+   <h3>Hojas</h3>
+   <p>Son alargadas, estrechas y parecidas a pequeñas agujas. Tienen una superficie verde y una parte inferior más clara.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">02</span>
+   <h3>Flores</h3>
+   <p>Son pequeñas y pueden tener colores azules, violetas, blancos o rosados.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">03</span>
+   <h3>Tallo</h3>
+   <p>Es leñoso y ramificado. Sus ramas jóvenes son más flexibles.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">04</span>
+   <h3>Aroma</h3>
+   <p>Posee un olor fresco, herbal e intenso que lo caracteriza.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">05</span>
+   <h3>Altura</h3>
+   <p>Puede crecer aproximadamente de uno a dos metros, según el ambiente.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">06</span>
+   <h3>Hábitat</h3>
+   <p>Se desarrolla en lugares soleados, con suelo bien drenado y poca humedad acumulada.</p>
+  </article>
+ </div>
+</section>
+
+<section id="usos">
+ <p class="eyebrow">03 · TRADICIÓN Y UTILIDAD</p>
+ <h2>¿Para qué se utiliza?</h2>
+ <div class="line"></div>
+
+ <div class="grid">
+  <article class="card">
+   <h3>🌿 Uso tradicional</h3>
+   <p>Se ha empleado tradicionalmente para molestias digestivas leves y molestias musculares y articulares menores.</p>
+  </article>
+
+  <article class="card">
+   <h3>🍲 Uso alimenticio</h3>
+   <p>Se utiliza como condimento en carnes, sopas, verduras, guisos y diferentes recetas.</p>
+  </article>
+
+  <article class="card">
+   <h3>🧴 Uso cosmético</h3>
+   <p>Forma parte de algunos champús, jabones y productos de cuidado personal.</p>
+  </article>
+
+  <article class="card">
+   <h3>🌸 Uso aromático</h3>
+   <p>Se incorpora en productos aromáticos y perfumes por su fragancia característica.</p>
+  </article>
+ </div>
+</section>
+
+<section id="propiedades">
+ <p class="eyebrow">04 · COMPOSICIÓN NATURAL</p>
+ <h2>Propiedades y componentes</h2>
+ <div class="line"></div>
+
+ <div class="dark">
+  <p>
+   El romero contiene sustancias naturales que han sido
+   estudiadas por sus propiedades antioxidantes y
+   otras actividades biológicas.
+  </p>
+  <br>
+  <ul>
+   <li><b>Ácido rosmarínico:</b> compuesto antioxidante.</li>
+   <li><b>Carnosol:</b> compuesto natural estudiado por su actividad antioxidante.</li>
+   <li><b>Ácido carnósico:</b> presente especialmente en sus hojas.</li>
+   <li><b>1,8-cineol:</b> componente aromático.</li>
+   <li><b>Alcanfor:</b> sustancia que contribuye a su aroma.</li>
+  </ul>
+ </div>
+
+ <div class="note">
+  <b>Dato importante:</b> que una sustancia tenga propiedades estudiadas en laboratorio no significa que cure enfermedades en las personas.
+ </div>
+</section>
+
+<section id="experiencias">
+ <p class="eyebrow">05 · SABERES DE GENERACIONES</p>
+ <h2>Experiencias de la gente</h2>
+ <div class="line"></div>
+
+ <p class="intro">
+  El romero también forma parte de las costumbres
+  familiares. Sus usos se han transmitido de generación
+  en generación.
+ </p>
+
+ <div class="grid" style="margin-top:30px">
+  <article class="card">
+   <h3>En la cocina</h3>
+   <p>Quienes lo utilizan como condimento destacan su aroma y el sabor que aporta a los alimentos.</p>
+  </article>
+
+  <article class="card">
+   <h3>En las familias</h3>
+   <p>Algunas familias cuentan que sus antepasados preparaban infusiones de romero como parte de sus remedios tradicionales.</p>
+  </article>
+
+  <article class="card">
+   <h3>En el cuidado personal</h3>
+   <p>Algunas personas prefieren productos cosméticos con romero por su fragancia y sus ingredientes vegetales.</p>
+  </article>
+ </div>
+
+ <div class="rose" style="margin-top:25px">
+  <h3>Una reflexión sobre las experiencias</h3>
+  <p>
+   Conocer las experiencias de nuestros familiares
+   permite valorar los conocimientos tradicionales.
+   Sin embargo, cada persona puede tener resultados
+   diferentes y estos relatos no demuestran eficacia médica.
+  </p>
+  <p>
+   Para esta investigación se pueden incorporar entrevistas
+   reales a familiares, indicando quién compartió la
+   experiencia y qué uso tradicional conoce.
+  </p>
+ </div>
+</section>
+
+<section id="aceite">
+ <p class="eyebrow">06 · PROCESAMIENTO NATURAL</p>
+ <h2>Aceite esencial de Romero</h2>
+ <div class="line"></div>
+
+ <p class="intro">
+  El aceite esencial es un producto aromático concentrado
+  que se obtiene principalmente de las partes aéreas
+  del romero mediante técnicas de extracción.
+ </p>
+
+ <img class="photo"
+ src="https://commons.wikimedia.org/wiki/Special:FilePath/Rosemary_plant.jpg"
+ alt="Hojas de romero">
+
+ <div class="soft">
+  <h3>Materiales del proceso profesional</h3>
+  <ul>
+   <li>Hojas y ramas de romero seleccionadas.</li>
+   <li>Agua.</li>
+   <li>Equipo de destilación por vapor.</li>
+   <li>Condensador.</li>
+   <li>Recipiente separador.</li>
+   <li>Envase apropiado para conservar el producto.</li>
+  </ul>
+ </div>
+
+ <h3 style="margin:30px 0 15px;font-family:'Playfair Display';font-size:26px;color:#405e4b">
+  Etapas de elaboración
+ </h3>
+
+ <div class="grid">
+  <article class="card">
+   <span class="number">01</span>
+   <h3>Selección</h3>
+   <p>Se eligen hojas y ramas sanas y limpias.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">02</span>
+   <h3>Preparación</h3>
+   <p>Se prepara el material vegetal para su procesamiento.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">03</span>
+   <h3>Destilación</h3>
+   <p>En un equipo especializado, el vapor atraviesa el material vegetal y transporta sustancias aromáticas.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">04</span>
+   <h3>Condensación</h3>
+   <p>El vapor se enfría y se convierte nuevamente en líquido.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">05</span>
+   <h3>Separación</h3>
+   <p>Se separa el aceite esencial del agua aromática mediante equipo adecuado.</p>
+  </article>
+
+  <article class="card">
+   <span class="number">06</span>
+   <h3>Conservación</h3>
+   <p>Se identifica y almacena el producto bajo condiciones apropiadas.</p>
+  </article>
+ </div>
+
+ <div class="rose" style="margin-top:25px">
+  <h3>⚠️ Precauciones</h3>
+  <p>
+   La destilación requiere equipo profesional y supervisión
+   capacitada. No debe improvisarse en casa. Los aceites
+   esenciales son concentrados y pueden irritar la piel.
+   No se deben ingerir ni aplicar puros.
+  </p>
+ </div>
+
+ <div class="soft" style="margin-top:25px">
+  <h3>¿Cómo se utiliza?</h3>
+  <p>
+   El aceite esencial puede formar parte de productos
+   aromáticos o cosméticos correctamente formulados.
+   Se deben seguir las instrucciones de la etiqueta
+   y consultar a un profesional antes de utilizarlo.
+  </p>
+  <p>
+   Nunca se debe colocar directamente en los ojos,
+   mucosas o piel sin una formulación adecuada.
+  </p>
+ </div>
+
+ <div class="note">
+  <b>¿Sabías que?</b> El aceite esencial no es lo mismo que el aceite macerado. El primero se obtiene mediante extracción de componentes volátiles; el segundo se prepara dejando la planta en un aceite vegetal.
+ </div>
+</section>
+
+<section>
+ <p class="eyebrow">07 · CUIDADO DE LA NATURALEZA</p>
+ <h2>¿Cómo cuidar el Romero?</h2>
+ <div class="line"></div>
+
+ <div class="grid">
+  <article class="card">
+   <h3>☀️ Luz</h3>
+   <p>Necesita buena exposición solar.</p>
+  </article>
+  <article class="card">
+   <h3>💧 Agua</h3>
+   <p>Requiere riego moderado y no tolera el encharcamiento.</p>
+  </article>
+  <article class="card">
+   <h3>🌱 Tierra</h3>
+   <p>Crece mejor en suelos con buen drenaje.</p>
+  </article>
+  <article class="card">
+   <h3>✂️ Poda</h3>
+   <p>Conviene retirar ramas secas y mantener su crecimiento.</p>
+  </article>
+ </div>
+</section>
+
+<section id="conclusion">
+ <p class="eyebrow">08 · APRENDIZAJE</p>
+ <h2>Conclusión</h2>
+ <div class="line"></div>
+
+ <div class="rose">
+  <p>
+   El romero es una planta de gran importancia por su
+   aroma, sus características y los diferentes usos
+   que las personas le han dado a lo largo de la historia.
+  </p>
+  <p>
+   Mediante esta investigación aprendimos a reconocer
+   sus partes, conocer sus componentes naturales,
+   identificar sus usos tradicionales y comprender
+   cómo se obtiene su aceite esencial.
+  </p>
+  <p>
+   También comprendimos que debemos utilizar las plantas
+   de manera responsable, conocer sus precauciones y
+   valorar los conocimientos que nuestros antepasados
+   han transmitido sobre la naturaleza.
+  </p>
+  <p><b>¡Cuidar las plantas es cuidar nuestra naturaleza!</b></p>
+ </div>
+</section>
+
+<section>
+ <p class="eyebrow">BIBLIOTECA BOTÁNICA</p>
+ <h2>Fuentes de información</h2>
+ <div class="line"></div>
+
+ <div class="card">
+  <ul>
+   <li><a href="https://www.kew.org/plants/rosemary" target="_blank">Royal Botanic Gardens, Kew.</a></li>
+   <li><a href="https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium" target="_blank">Agencia Europea de Medicamentos: hoja de romero.</a></li>
+   <li><a href="https://www.poison.org/articles/essential-oils" target="_blank">Poison Control: seguridad de los aceites esenciales.</a></li>
+   <li><a href="https://commons.wikimedia.org/wiki/Category:Salvia_rosmarinus" target="_blank">Wikimedia Commons: imágenes de romero.</a></li>
+  </ul>
+ </div>
+</section>
+
+<footer>
+ <h2>Rosemary Garden</h2>
+ <p>✿ El conocimiento florece cuando aprendemos de la naturaleza ✿</p>
+ <p>Investigación de la planta medicinal Romero</p>
+ <p style="margin-top:20px;color:#e4d4bc">
+  Salvia rosmarinus · Herbario Natural
+ </p>
+</footer>
+
+</body>
+</html>
